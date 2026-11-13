@@ -1,0 +1,15 @@
+.DS_Store
+*.pdf
+*.docx
+!assets/cv/Mohamad-Khairulamirin-CV.pdf
+__pycache__/
+
+# Private working notes. They stay on this machine and never go into the public repo.
+/.orchestrate/
+/plans/
+/CLAUDE.md
+/cv/
+/scripts/build_cv.py
+/design/
+/docs/*
+!/docs/assets.md
