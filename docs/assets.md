@@ -4,6 +4,7 @@ Where every image on the site came from. Originals of generated images are in `d
 
 | File | Source | Notes |
 | --- | --- | --- |
+| `assets/img/jimmat.webp` | Screenshot of the live https://jimmat.com/deals page, 1280×800, headless Chrome with reduced motion, 2026-11-30 | The user's own product. Shows brand names and promotion images as they appear on the live site |
 | `assets/img/tradebook.webp` | Screenshot of the local tradebook `/demo` page, 1280×800, 2026-11-12 | Synthetic demo data only, seeded into a throwaway database |
 | `assets/img/cetak-pintar.png` | Copied from `cetak-pintar/static/img/screenshot-form.png` | Public project |
 | `assets/img/coding-agent-skills.svg`, `assets/img/ai-context.svg` | Drawn as SVG by Codex | No real paths or usernames |
